@@ -27,7 +27,7 @@
           "[normal] bb" = "feedkeys :bmark<Space>";
           "[normal] bd" = "feedkeys :bdelete<Space> ";
           "[normal] bl" = "feedkeys :blist<Return>";
-          "[normal] <C-o>" = "file_chooser";
+          "[normal] O" = "file_chooser";
         };
       };
     };
