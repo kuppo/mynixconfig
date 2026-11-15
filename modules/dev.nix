@@ -27,12 +27,18 @@
 
             # c
             (lib.optional myOpts.languages.c [
-              # gcc
-              clang
-              lld
-              libllvm
-              openocd
+              # using gcc
+              gcc
+              gcc-arm-embedded
+
+              # using llvm clang
+              # llvmPackages.clangWithLibcAndBasicRtAndLibcxx
+              # llvmPackages.lld
+              # llvmPackages.bintools-unwrapped
+              # (lib.optional myOpts.lsp llvmPackages.clang-tools)
+
               (lib.optional myOpts.lsp clang-tools)
+              openocd
               (lib.optional myOpts.dap (self.wrappers.codelldb.wrap { inherit pkgs; }))
             ])
 
