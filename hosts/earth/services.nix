@@ -19,10 +19,14 @@
         libinput.enable = true;
         v2raya = {
           enable = true;
-          # cliPackage = pkgs.xray;
+          cliPackage = pkgs.xray;
         };
         gvfs.enable = true;
         power-profiles-daemon.enable = true;
+
+        # allow openocd to flash chips
+        udev.packages = [ pkgs.openocd ];
       };
+
     };
 }
