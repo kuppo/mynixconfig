@@ -68,6 +68,8 @@ rec {
             "audio"
             "wireshark"
             "networkmanager"
+            "dialout"
+            "plugdev"
           ];
         };
         secUser = {

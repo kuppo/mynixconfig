@@ -27,6 +27,6 @@
         # allow openocd to flash chips
         udev.packages = [ pkgs.openocd ];
       };
-
+      users.groups.plugdev = { };
     };
 }
