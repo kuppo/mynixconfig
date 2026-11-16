@@ -49,15 +49,15 @@
                 }
               ];
               binds = {
-                "Mod+Return" = _: {
+                "Super+Return" = _: {
                   props.hotkey-overlay-title = "Open a Terminal: ${config.myoptions.desktop.userTerminal}";
                   content.spawn = "${config.myoptions.desktop.userTerminal}";
                 };
-                "Mod+D" = _: {
+                "Super+D" = _: {
                   content.spawn-sh = "noctalia msg panel-toggle launcher";
                   props.hotkey-overlay-title = "Open noctalia launcher";
                 };
-                "Mod+S" = _: {
+                "Super+S" = _: {
                   content.spawn-sh = "noctalia msg settings-toggle";
                   props.hotkey-overlay-title = "Open noctalia settings";
                 };
