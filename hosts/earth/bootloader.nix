@@ -3,6 +3,9 @@
   flake.nixosModules.earthBootloader = {
     config = {
       boot = {
+        extraModprobeConfig = ''
+          options hid_apple fnmode=2
+        '';
         plymouth = {
           enable = false;
           extraConfig = ''
