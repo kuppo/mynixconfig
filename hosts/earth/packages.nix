@@ -20,7 +20,7 @@
         # sioyek
         self.packages.${pkgs.stdenv.hostPlatform.system}.zathura
         _7zip-zstd
-        blender
+        # blender
         bc
         brave
         curl
