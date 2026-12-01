@@ -27,15 +27,14 @@
         ],
         "nixpkgs": [
           "nixpkgs"
-        ],
-        "treefmt-nix": "treefmt-nix"
+        ]
       },
       "locked": {
-        "lastModified": 1792057823,
-        "narHash": "sha256-x/zEPsUGw0p10/R2X6GkvkIh6KsRiUFSEp6NdEw7/JM=",
+        "lastModified": 1796115989,
+        "narHash": "sha256-W5djLMHzZZrULcwjbXpzFixlRhHGJjwXqPf4x2hJJ7g=",
         "ref": "refs/heads/main",
-        "rev": "e78b9752621f1f1fcaeaefeebec0f3477f81652b",
-        "revCount": 273,
+        "rev": "26c3bec3a8ffb3e354f118bb491ea18c093ab4d6",
+        "revCount": 299,
         "type": "git",
         "url": "https://github.com/Mic92/direnv-instant"
       },
@@ -103,11 +102,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1792982269,
-        "narHash": "sha256-5R5CFIKj06qTQevhg/rCFUSAMxfNgdn0oIBL57R7u0Y=",
+        "lastModified": 1794368463,
+        "narHash": "sha256-ncpk0eCCyhU7M7U/PGbtwb1PXqobksBBYbJJ13abV2g=",
         "ref": "refs/heads/main",
-        "rev": "e45b24b7df093299072b13bf3144ed0ee340e769",
-        "revCount": 819,
+        "rev": "05721a428830972f025a8575b1a19c418d422d1b",
+        "revCount": 825,
         "type": "git",
         "url": "https://github.com/nix-community/NixOS-WSL"
       },
@@ -140,11 +139,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1793956102,
-        "narHash": "sha256-dASUovwB3DUoTm6daga0hsNZZAFCCGlUS4FPBjK0OwA=",
+        "lastModified": 1796151532,
+        "narHash": "sha256-63hPYv/hYH04y0RhFwlmJSgnT9QKLQ26Uza3GWH0x5U=",
         "ref": "refs/heads/master",
-        "rev": "74cebce67ef6671ea48fda353a5be2d229bd2920",
-        "revCount": 2359,
+        "rev": "5543c39be2dcdd4e126736a764789e7ed7af4f74",
+        "revCount": 2384,
         "type": "git",
         "url": "https://github.com/oxalica/rust-overlay"
       },
@@ -160,11 +159,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1793995029,
-        "narHash": "sha256-ZlE4BtMjWhfC6rFXLO9Qimn36Ene1INqCgKDDvazjhc=",
+        "lastModified": 1795471345,
+        "narHash": "sha256-2p8/wnENYHU2Z79Ir/rpq+V1sMI9mSD6xGAlvlbVBUY=",
         "ref": "refs/heads/master",
-        "rev": "89a234ce2daf6e568a7d4b4fe250afdd23d84e20",
-        "revCount": 1266,
+        "rev": "d5abe5e53200ad48254e8e6bd95e6cef94e66577",
+        "revCount": 1273,
         "type": "git",
         "url": "https://github.com/Mic92/sops-nix"
       },
@@ -175,10 +174,10 @@
     },
     "stable": {
       "locked": {
-        "lastModified": 1793865203,
-        "narHash": "sha256-/cpdPHaySDIyCgZI6EWngiM6jK3YLUNzv1b7lTzy6Bk=",
+        "lastModified": 1795963614,
+        "narHash": "sha256-n1a5xx+EsopmJXtW7iCKm/ZdWxndx4FJT8ZFpGbvkXo=",
         "ref": "nixos-26.05",
-        "rev": "c56a87d8e41ce69bd2af57eb35dcc117a9dfca33",
+        "rev": "9aa1957a97793db1ac0df0b9f6a9d1da286a24f9",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/NixOS/nixpkgs"
@@ -188,35 +187,14 @@
         "shallow": true,
         "type": "git",
         "url": "https://github.com/NixOS/nixpkgs"
-      }
-    },
-    "treefmt-nix": {
-      "inputs": {
-        "nixpkgs": [
-          "direnv-instant",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1791490544,
-        "narHash": "sha256-qScE7Wz6Zg7eg8ItUpnkmKgst8weWschGe0E8jM4rj4=",
-        "owner": "numtide",
-        "repo": "treefmt-nix",
-        "rev": "4cfe8d7065cc8ca91c0a50361b6dd74920eeb1f5",
-        "type": "github"
-      },
-      "original": {
-        "owner": "numtide",
-        "repo": "treefmt-nix",
-        "type": "github"
       }
     },
     "unstable": {
       "locked": {
-        "lastModified": 1793726008,
-        "narHash": "sha256-jQp1wKvbwWdLBASTXkSi/VYmDJ5AbBi1WvcMt9HWJC8=",
+        "lastModified": 1795911899,
+        "narHash": "sha256-OKvZpNQnLc24N/vuklyiHDYmFT4ZQRb5b3Rovh1/Hkg=",
         "ref": "nixos-unstable",
-        "rev": "1d060086d60cb76a40cf37109f979d88a5bd6396",
+        "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/NixOS/nixpkgs"
@@ -235,11 +213,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1794032874,
-        "narHash": "sha256-Ld7/0G/duRjHXon9Okjg1Pl9WwCas1oC2nLBOXpNw60=",
+        "lastModified": 1796137493,
+        "narHash": "sha256-pXv3E8ei4Hsd1l3NottmyyRiLNwCrBXjzN39jmhu2Ms=",
         "ref": "refs/heads/main",
-        "rev": "6361961599683bc751e752add968337cfd5add27",
-        "revCount": 821,
+        "rev": "435c4e34a9408a7d07dc9704f92ebea82b17862f",
+        "revCount": 849,
         "type": "git",
         "url": "https://github.com/nix-community/nix-wrapper-modules"
       },
