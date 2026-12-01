@@ -24,22 +24,31 @@
             (lib.optional myOpts.buildTools.cmake cmake)
             (lib.optional myOpts.buildTools.make gnumake)
             (lib.optional myOpts.buildTools.ninja ninja)
+            meson
 
             # c
             (lib.optional myOpts.languages.c [
               # using gcc
               gcc
               gcc-arm-embedded
+              compiledb
 
               # using llvm clang
-              # llvmPackages.clangWithLibcAndBasicRtAndLibcxx
-              # llvmPackages.lld
-              # llvmPackages.bintools-unwrapped
-              # (lib.optional myOpts.lsp llvmPackages.clang-tools)
+              libllvm
+              lld
+              clang
 
               (lib.optional myOpts.lsp clang-tools)
               openocd
-              (lib.optional myOpts.dap (self.wrappers.codelldb.wrap { inherit pkgs; }))
+              (lib.optional myOpts.dap [
+                (self.wrappers.cpptools.wrap {
+                  inherit pkgs;
+                })
+                (self.wrappers.codelldb.wrap {
+                  inherit pkgs;
+                })
+                gdb
+              ])
             ])
 
             # lua
@@ -151,6 +160,9 @@
               ripgrep
             ]
           ];
+
+        # add a fix link to the arm-gcc toolchain
+        environment.etc."arm-none-eabi-toolchain".source = "${pkgs.gcc-arm-embedded}";
 
         # fix for "NixOS cannot run dynamically linked executables intended for generic Linux environments out of the box."
         programs = {
