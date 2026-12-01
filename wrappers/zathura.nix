@@ -27,7 +27,10 @@
           "[normal] bb" = "feedkeys :bmark<Space>";
           "[normal] bd" = "feedkeys :bdelete<Space> ";
           "[normal] bl" = "feedkeys :blist<Return>";
+          "[normal] bj" = "feedkeys :bjump<Space>";
           "[normal] O" = "file_chooser";
+          "[normal] =" = "zoom in";
+          "[normal] -" = "zoom out";
         };
       };
     };
