@@ -14,7 +14,7 @@
       ];
 
       config = {
-        myoptions.desktop.dm = "greetd";
+        myoptions.desktop.dm = "ly";
         myoptions.desktop.userTerminal = "kitty";
         environment.sessionVariables = {
           TERMINAL = "${config.myoptions.desktop.userTerminal}";
