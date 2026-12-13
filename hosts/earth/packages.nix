@@ -53,7 +53,7 @@
         trash-cli
         vlc
         wget
-        yt-dlg
+        yt-dlp
         zoxide
       ];
       environment.sessionVariables = {
