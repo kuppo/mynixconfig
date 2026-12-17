@@ -30,11 +30,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796886408,
-        "narHash": "sha256-HsTja5jzl1SkEKfqIkVJvqJwVLOHR1ItbIO4CTGLbhw=",
+        "lastModified": 1797491087,
+        "narHash": "sha256-ocw4uWFJb4Jcb6DZ9Ycldg4erwizqJ7gVa93UuqrC/c=",
         "ref": "refs/heads/main",
-        "rev": "ff0abd82a56c116c11e1b06e6064ac1df3a673f8",
-        "revCount": 303,
+        "rev": "0beae9c9d6cb315588eb57cdfca81ec19094cf89",
+        "revCount": 304,
         "type": "git",
         "url": "https://github.com/Mic92/direnv-instant"
       },
@@ -139,11 +139,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797093872,
-        "narHash": "sha256-qGbmxE1eJOYSeCiJwKjpc6Szh4Fn/G4E13Gd55hGqew=",
+        "lastModified": 1797495327,
+        "narHash": "sha256-iaVY4RPGul5aSYu0UtdPH+7OBt6kWplOWlSSPeeyqc0=",
         "ref": "refs/heads/master",
-        "rev": "4e81a34ecf6f8bb19dd28a404b2682af0ae7f6f3",
-        "revCount": 2394,
+        "rev": "d7247da512f137bc56f529511a0fea50ec0b37b3",
+        "revCount": 2399,
         "type": "git",
         "url": "https://github.com/oxalica/rust-overlay"
       },
@@ -174,10 +174,10 @@
     },
     "stable": {
       "locked": {
-        "lastModified": 1796961681,
-        "narHash": "sha256-qKfKNbrQdLlr6oLhAnLBy0DauTxLahtUDAolnDLX+2s=",
+        "lastModified": 1797455030,
+        "narHash": "sha256-Hfj9Ae0p9fi2b+O5NY3ohlPrzF4oZhR4WtuWeVP8AvY=",
         "ref": "nixos-26.05",
-        "rev": "d80303f81960ce9fb2a936d5346dc2d84b847b6f",
+        "rev": "5d67bbb77f884d1241d78cc7037efa20762c5294",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/NixOS/nixpkgs"
@@ -191,10 +191,10 @@
     },
     "unstable": {
       "locked": {
-        "lastModified": 1796840808,
-        "narHash": "sha256-CiN1yJeCXmymj87irCF6TEvUCqZU7dRwN0C91bQ5t/Y=",
+        "lastModified": 1797460341,
+        "narHash": "sha256-NxW4dvb9hbBje56jymYsBWiG0ychvcbDJknuLDnO7zE=",
         "ref": "nixos-unstable",
-        "rev": "a349d4b3ce421fa2a68b233bf13609665ebf0884",
+        "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/NixOS/nixpkgs"
@@ -213,11 +213,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796728926,
-        "narHash": "sha256-0prVQM1fEStnxrBCAERG3LbcqnL9bqAspq660bJvx48=",
+        "lastModified": 1797338853,
+        "narHash": "sha256-jWY3qgeVmPD37M263jTyQ5uQy+YU4+sWy8lB3MHtqfI=",
         "ref": "refs/heads/main",
-        "rev": "04fdf55b4aaadff729e506ad4ead2809afb6ab96",
-        "revCount": 852,
+        "rev": "fc3e6579bb446e6bbdc8f0f11aea149e350fe8f6",
+        "revCount": 857,
         "type": "git",
         "url": "https://github.com/nix-community/nix-wrapper-modules"
       },
