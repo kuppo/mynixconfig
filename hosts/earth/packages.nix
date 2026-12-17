@@ -28,14 +28,14 @@
         dust
         eza
         # firefox
-        flameshot
+        # flameshot
         freecad-wayland
         gimp
         # gradia
         # self.packages.${pkgs.stdenv.hostPlatform.system}.helix
         htop
         kdePackages.kdenlive
-        kdePackages.okular
+        # kdePackages.okular
         # kicad
         libreoffice
         ksnip
@@ -43,7 +43,7 @@
         nix-tree
         numix-cursor-theme
         numix-icon-theme-square
-        fresh-editor
+        # fresh-editor
         nwg-look
         # pi-coding-agent
         qqmusic
